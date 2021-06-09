@@ -1,4 +1,4 @@
-[Introdução portas lógicas](Introdução portas lógicas)FACIMP - Faculdade de Imperatriz
+FACIMP - Faculdade de Imperatriz
 
 Núcleo de Tecnologia ( https://github.com/NT-Facimp )
 
@@ -10,7 +10,7 @@ Documentação (Portas lógicas):
 
 Links da atividade:
 
-[1 Introdução portas lógicas](1 Introdução portas lógicas)
+1 Introdução portas lógicas
 
 2 A porta AND
 
