@@ -1,4 +1,6 @@
-[1 Introdução portas lógicas](1 Introdução portas lógicas)[Introdução portas lógicas](Introdução portas lógicas)# Portas Lógicas (AND, OR, XOR, NOT, NAND, NOR e XNOR)
+[Introdução portas lógicas](Introdução portas lógicas)
+
+Introdução portas lógicas)# Portas Lógicas (AND, OR, XOR, NOT, NAND, NOR e XNOR)
 
 Uma porta lógica é um bloco de construção fundamental de um circuito digital. 
 A maioria das portas lógicas tem duas entradas e uma saída. 
