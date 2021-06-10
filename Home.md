@@ -25,8 +25,10 @@ Links da atividade:
 
 7 A porta XNOR
 
-8 circuítos de lógico
+8 porta NOT
 
-9 Simulador
+9 circuítos de lógico
 
-10 Referências 
+Simulador
+
+Referências 
