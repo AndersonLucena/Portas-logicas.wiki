@@ -1,5 +1,5 @@
 
-# A porta XNOR 
+### A porta XNOR 
 
 (exclusive-NOR) porta é uma combinação da porta XOR seguido por um inversor. Sua saída é "Verdadeira" se as entradas são iguais, e "Falsa" caso as entradas são diferentes.
 
