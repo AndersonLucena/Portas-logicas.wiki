@@ -7,3 +7,5 @@ de saída é à direita.) A saída é "Verdadeira" quando ambas as entradas são
 "Verdadeiras". Caso contrário, a saída é "falso".
 
 porta AND.png
+
+![](https://github.com/AndersonLucena/Portas-logicas/blob/master/porta%20AND.png)
