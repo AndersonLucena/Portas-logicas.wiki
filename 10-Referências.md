@@ -3,7 +3,7 @@
 
 https://www.embarcados.com.br/portas-logicas/
 
-31/07/2015Thiago Lima
+31/07/2015    Thiago Lima
 
 http://wifi-prompt.blogspot.com/p/portas-logicas-and-or-xor-not-nand-nor.html
 
