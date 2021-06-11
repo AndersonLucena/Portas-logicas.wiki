@@ -27,8 +27,8 @@ Links da atividade:
 
 8 A porta NOT
 
-circuítos de lógico
+9 circuítos de lógico
 
 Simulador
 
-9 Referências 
+Referências 
