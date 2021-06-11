@@ -11,7 +11,7 @@ Documentação (Portas lógicas):
 Links da atividade:
 
 
-![https://github.com/AndersonLucena/Portas-logicas/wiki/1-Introdu%C3%A7%C3%A3o-portas-l%C3%B3gicas](1 Introdução portas lógicas)
+1 Introdução portas lógicas
 
 2 A porta AND
 
