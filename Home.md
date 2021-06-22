@@ -26,7 +26,7 @@ Links da atividade:
 
 [8 A porta NOT](https://github.com/AndersonLucena/Portas-logicas/wiki/8-A-porta-NOT)
 
-9 circuítos de lógico
+[9 circuitos lógicos](https://github.com/AndersonLucena/Portas-logicas/wiki/9-circu%C3%ADtos-de-l%C3%B3gico)
 
 Simulador
 
