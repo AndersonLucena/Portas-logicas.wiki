@@ -10,8 +10,8 @@ Documentação (Portas lógicas):
 
 Links da atividade:
 
-[1 Introdução portas lógicas](1 Introdução portas lógicas)
-1 Introdução portas lógicas
+[1 Introdução portas lógicas]
+
 
 2 A porta AND
 
