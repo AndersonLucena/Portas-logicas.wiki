@@ -30,4 +30,4 @@ Links da atividade:
 
 [Simulador](https://github.com/AndersonLucena/Portas-logicas/wiki/Simulador)
 
-Referências 
+[Referências](https://github.com/AndersonLucena/Portas-logicas/wiki/Refer%C3%AAncias)
