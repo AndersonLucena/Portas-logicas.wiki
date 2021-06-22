@@ -22,7 +22,7 @@ Links da atividade:
 
 [6 A porta NOR](https://github.com/AndersonLucena/Portas-logicas/wiki/6-A-porta-NOR)
 
-7 A porta XNOR
+[7 A porta XNOR](https://github.com/AndersonLucena/Portas-logicas/wiki/7-A-porta-XNOR)
 
 8 A porta NOT
 
