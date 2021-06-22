@@ -16,7 +16,7 @@ Links da atividade:
 
 [3 A porta "OR"](https://github.com/AndersonLucena/Portas-logicas/wiki/3-A-porta-%22OR%22)
 
-4 A porta XOR
+[4 A porta XOR](https://github.com/AndersonLucena/Portas-logicas/wiki/4-A-porta-XOR)
 
 5 A porta NAND
 
