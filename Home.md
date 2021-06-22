@@ -20,7 +20,7 @@ Links da atividade:
 
 [5 A porta NAND](https://github.com/AndersonLucena/Portas-logicas/wiki/5-A-porta-NAND)
 
-6 A porta NOR
+[6 A porta NOR](https://github.com/AndersonLucena/Portas-logicas/wiki/6-A-porta-NOR)
 
 7 A porta XNOR
 
