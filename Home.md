@@ -24,7 +24,7 @@ Links da atividade:
 
 [7 A porta XNOR](https://github.com/AndersonLucena/Portas-logicas/wiki/7-A-porta-XNOR)
 
-8 A porta NOT
+[8 A porta NOT](https://github.com/AndersonLucena/Portas-logicas/wiki/8-A-porta-NOT)
 
 9 circuítos de lógico
 
