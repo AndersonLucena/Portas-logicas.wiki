@@ -1,4 +1,4 @@
-[1 Introdução portas lógicas](https://github.com/AndersonLucena/Portas-logicas/wiki/1-Introdu%C3%A7%C3%A3o-portas-l%C3%B3gicas)FACIMP - Faculdade de Imperatriz
+FACIMP - Faculdade de Imperatriz
 
 Núcleo de Tecnologia ( https://github.com/NT-Facimp )
 
@@ -14,7 +14,7 @@ Links da atividade:
 
 [2 A porta AND](https://github.com/AndersonLucena/Portas-logicas/wiki/2-A-porta-AND)
 
-3 A porta "OR"
+[3 A porta "OR"](https://github.com/AndersonLucena/Portas-logicas/wiki/3-A-porta-%22OR%22)
 
 4 A porta XOR
 
