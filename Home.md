@@ -10,9 +10,9 @@ Documentação (Portas lógicas):
 
 Links da atividade:
 
-[1 Introdução portas lógicas](https://github.com/AndersonLucena/Portas-logicas/wiki/1-Introdu%C3%A7%C3%A3o-portas-l%C3%B3gicas)1 Introdução portas lógicas
+[1 Introdução portas lógicas](https://github.com/AndersonLucena/Portas-logicas/wiki/1-Introdu%C3%A7%C3%A3o-portas-l%C3%B3gicas)
 
-2 A porta AND
+[2 A porta AND](https://github.com/AndersonLucena/Portas-logicas/wiki/2-A-porta-AND)
 
 3 A porta "OR"
 
