@@ -28,6 +28,7 @@ Links da atividade:
 
 [9 circuitos lógicos](https://github.com/AndersonLucena/Portas-logicas/wiki/9-circu%C3%ADtos-de-l%C3%B3gico)
 
+[Referências](https://github.com/AndersonLucena/Portas-logicas/wiki/Refer%C3%AAncias)
+
 [Simulador](https://github.com/AndersonLucena/Portas-logicas/wiki/Simulador)
 
-[Referências](https://github.com/AndersonLucena/Portas-logicas/wiki/Refer%C3%AAncias)
